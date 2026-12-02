@@ -1,0 +1,11 @@
+PLAINROOT_GAME_SCORES_0.1 {
+  global:
+    plainroot_game_scores_read_v1;
+    plainroot_game_scores_submit_v1;
+    plainroot_game_scores_list_games_v1;
+    plainroot_game_scores_game_list_count_v1;
+    plainroot_game_scores_game_list_id_v1;
+    plainroot_game_scores_game_list_release_v1;
+  local:
+    *;
+};
