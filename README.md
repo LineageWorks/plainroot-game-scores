@@ -63,3 +63,8 @@ The staged package installs the shared library, C and C++ headers, and
 pkg-config metadata. A standalone checkout can use `meson setup build`,
 `meson compile -C build`, and `meson test -C build` with
 `plainroot-core` available to pkg-config.
+
+## License
+
+The software is licensed under the [GNU General Public License](LICENSE),
+version 3 or any later version (`GPL-3.0-or-later`).
