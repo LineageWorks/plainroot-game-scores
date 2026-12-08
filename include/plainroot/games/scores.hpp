@@ -1,3 +1,8 @@
+/**
+ * @file
+ * @brief C++ table ownership and snapshot wrappers for local game scores.
+ */
+
 #ifndef PLAINROOT_GAME_SCORES_HPP
 #define PLAINROOT_GAME_SCORES_HPP
 
